@@ -1,0 +1,16 @@
+:root{
+    --primary-color:blue;
+    --secondary-color:red;
+    --text-color:brown;
+    --font-family-1:Arial, Helvetica, sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+body{
+    line-height: 1.5;
+    font-size: 1em;
+    font-family:var(--font-family-1);
+}
